@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yassine Ajgoune — Coder, Creator, Photographer</title>
+  <meta name="description" content="Yassine Ajgoune is a coder, creator, cybersecurity enthusiast, and photographer. He builds websites, experiments with AI-powered development, and captures places through photography.">
+  <meta name="author" content="Yassine Ajgoune">
+  <meta name="theme-color" content="#05060a">
+  <meta property="og:title" content="Yassine Ajgoune — Coder, Creator, Photographer">
+  <meta property="og:description" content="Code, cybersecurity, and photography. A personal portfolio by Yassine Ajgoune.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="images/profile.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="images/profile.webp" type="image/webp">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>document.documentElement.classList.add("js");</script>
+  <script type="application/ld+json" id="person-ld">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Yassine Ajgoune",
+    "email": "mailto:iv4net09@gmail.com",
+    "jobTitle": "Coder. Creator. Cybersecurity Enthusiast. Photographer.",
+    "sameAs": [
+      "https://www.instagram.com/yassin3_ajg/",
+      "https://x.com/iv4net_",
+      "https://www.facebook.com/Yassin3"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <canvas id="field" aria-hidden="true"></canvas>
+  <div class="orbs" aria-hidden="true"><span></span><span></span><span></span></div>
+
+  <header class="nav">
+    <a class="brand" href="#home" aria-label="Yassine Ajgoune, back to top">
+      <span class="mark" aria-hidden="true">YA</span>
+      <span data-bind="name">Yassine Ajgoune</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu">
+      <span class="sr-only">Menu</span>
+      <span></span>
+      <span></span>
+    </button>
+    <nav id="nav-menu" aria-label="Primary">
+      <a href="#about">About</a>
+      <a href="#work">Work</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section id="home" class="hero">
+      <div class="shell hero-grid">
+        <div class="hero-copy">
+          <p class="status"><span class="pulse" aria-hidden="true"></span> <span data-bind="availability">Open to new ideas</span></p>
+          <p class="kicker" data-bind="eyebrow">Hello, I'm</p>
+          <h1 data-bind="name">Yassine Ajgoune</h1>
+          <p class="headline" data-bind="headline">Coder. Creator. Cybersecurity Enthusiast. Photographer.</p>
+          <p class="lede" data-bind="intro">I turn ideas into reality through code, creativity, and technology. From building modern websites and exploring cybersecurity to capturing extraordinary moments through photography, I love creating things that make an impact.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">Explore My Work</a>
+            <a class="btn btn-ghost" href="#contact">Contact Me</a>
+          </div>
+          <div class="hero-social" id="hero-social" aria-label="Social media"></div>
+        </div>
+        <div class="hero-portrait">
+          <div class="frame">
+            <span class="corner c1" aria-hidden="true"></span>
+            <span class="corner c2" aria-hidden="true"></span>
+            <span class="corner c3" aria-hidden="true"></span>
+            <span class="corner c4" aria-hidden="true"></span>
+            <img src="images/profile.webp" width="614" height="610" alt="Portrait of Yassine Ajgoune" fetchpriority="high">
+          </div>
+          <ul class="float-notes">
+            <li>Vibe coder</li>
+            <li>Ethical hacking</li>
+            <li>Photographer</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <p>Vibe coder <span></span> True coder <span></span> Cybersecurity <span></span> Websites <span></span> Photography <span></span> Ethical practice <span></span></p>
+        <p>Vibe coder <span></span> True coder <span></span> Cybersecurity <span></span> Websites <span></span> Photography <span></span> Ethical practice <span></span></p>
+      </div>
+    </div>
+
+    <section id="about" class="section">
+      <div class="shell about-grid">
+        <div class="about-copy reveal">
+          <p class="kicker">02 — About</p>
+          <h2 data-bind="aboutTitle">More Than Just a Coder.</h2>
+          <p class="lede" data-bind="aboutText">I'm a passionate digital creator who combines technology and creativity. I enjoy coding, experimenting with AI-powered development, exploring cybersecurity and ethical hacking, creating websites, and expressing my creativity through photography.</p>
+          <h3 class="subhead">Goals</h3>
+          <blockquote data-bind="goals">My goal is to keep learning, building, innovating, and turning ambitious ideas into reality.</blockquote>
+          <h3 class="subhead">Interests</h3>
+          <ul class="chips" id="interest-list"></ul>
+        </div>
+        <div class="about-visual reveal">
+          <figure class="stack-main">
+            <img src="images/lounge.webp" width="960" height="1280" alt="Yassine seated in a wood-paneled lounge">
+          </figure>
+          <figure class="stack-float">
+            <img src="images/coast.webp" width="1216" height="1280" alt="Yassine looking over a rocky coastline">
+          </figure>
+        </div>
+      </div>
+      <div class="shell">
+        <h3 class="subhead pad">Personal information</h3>
+        <div class="fact-grid" id="fact-list"></div>
+        <h3 class="subhead pad">Experience</h3>
+        <div class="path-grid" id="path-list"></div>
+      </div>
+    </section>
+
+    <section id="work" class="section">
+      <div class="shell">
+        <header class="section-head reveal">
+          <p class="kicker">03 — What I do</p>
+          <h2>Five ways I make things.</h2>
+          <p>Technology on one side, a camera on the other. The work lives where those habits meet.</p>
+        </header>
+        <div class="service-grid" id="service-list"></div>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <div class="shell">
+        <header class="section-head reveal">
+          <p class="kicker">04 — Skills</p>
+          <h2>A map of what I practice.</h2>
+          <p>These levels are a personal snapshot of where I am right now, not a certificate.</p>
+        </header>
+        <div class="skill-grid" id="skill-list"></div>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="shell">
+        <header class="section-head reveal">
+          <p class="kicker">05 — Projects</p>
+          <h2>Selected directions.</h2>
+          <p>Concepts across websites, code, defensive security, and photography. Swap in finished work anytime.</p>
+        </header>
+        <div class="filters" id="project-filters" role="group" aria-label="Filter projects"></div>
+        <div class="project-grid" id="project-list"></div>
+        <p id="project-empty" class="empty" hidden>Nothing in this filter yet.</p>
+      </div>
+    </section>
+
+    <section id="gallery" class="section">
+      <div class="shell">
+        <header class="section-head reveal">
+          <p class="kicker">06 — Gallery</p>
+          <h2>Frames I kept.</h2>
+          <p>Cities at night, water, rooms, and open land. Click a photo to view it larger.</p>
+        </header>
+        <div class="gallery" id="gallery-list"></div>
+      </div>
+    </section>
+
+    <section id="social" class="section">
+      <div class="shell">
+        <header class="section-head reveal">
+          <p class="kicker">07 — Social</p>
+          <h2>Find me online.</h2>
+          <p>The networks I actually use. New ones appear here as soon as a link is added.</p>
+        </header>
+        <div class="social-band" id="band-social"></div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="shell contact-grid">
+        <div class="reveal">
+          <p class="kicker">08 — Contact</p>
+          <h2>Start a conversation.</h2>
+          <p class="lede">Send a note about a website, a photo, a collaboration, or a question. I read every message.</p>
+          <a class="mail-block" data-mail href="mailto:iv4net09@gmail.com">
+            <span>Email</span>
+            <strong data-bind="email">iv4net09@gmail.com</strong>
+          </a>
+          <div class="contact-social" id="contact-social" aria-label="Social media"></div>
+        </div>
+        <form id="contact-form" class="form reveal" novalidate>
+          <div class="field">
+            <label for="c-name">Name</label>
+            <input id="c-name" name="name" type="text" autocomplete="name" required maxlength="80">
+            <p class="error" data-error="name"></p>
+          </div>
+          <div class="field">
+            <label for="c-email">Email</label>
+            <input id="c-email" name="email" type="email" autocomplete="email" required maxlength="120">
+            <p class="error" data-error="email"></p>
+          </div>
+          <div class="field">
+            <label for="c-message">Message</label>
+            <textarea id="c-message" name="message" rows="6" required maxlength="4000"></textarea>
+            <p class="error" data-error="message"></p>
+          </div>
+          <button class="btn btn-primary" type="submit">Send message</button>
+          <p id="form-status" class="form-status" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="shell footer-grid">
+      <div>
+        <p class="brand-line" data-bind="name">Yassine Ajgoune</p>
+        <p class="fine">Coder, creator, cybersecurity enthusiast, photographer.</p>
+      </div>
+      <nav aria-label="Footer">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="footer-social" id="footer-social"></div>
+    </div>
+    <div class="shell legal">
+      <p>© <span id="year">2026</span> <span data-bind="name">Yassine Ajgoune</span>. All rights reserved.</p>
+      <a href="#home">Back to top</a>
+    </div>
+  </footer>
+
+  <dialog id="lightbox" aria-label="Photo viewer">
+    <button class="lightbox-btn close" type="button" data-lightbox="close" aria-label="Close photo">×</button>
+    <button class="lightbox-btn prev" type="button" data-lightbox="prev" aria-label="Previous photo">‹</button>
+    <figure>
+      <img id="lightbox-image" alt="">
+      <figcaption id="lightbox-caption"></figcaption>
+    </figure>
+    <button class="lightbox-btn next" type="button" data-lightbox="next" aria-label="Next photo">›</button>
+  </dialog>
+  <div id="toast" class="toast" role="status" hidden></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
